@@ -8,7 +8,7 @@ const UserLogin = () => {
   const[password,setPassword] = useState("");
 
   const navigate = useNavigate();
-  const [user,setUser] = useContext(UserDataContext);
+  const [setUser] = useContext(UserDataContext);
   const handleSubmit = async (e) => {
     e.preventDefault();
     const existingUser = {email:email,password:password};

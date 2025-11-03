@@ -2,7 +2,7 @@ import React, { createContext, useState } from 'react';
 
 export const CaptainDataContext = createContext();
 
-export const CaptainContext = ({ children }) => {
+const CaptainContext = ({ children }) => {
   const [captain, setCaptain] = useState(null); // initially null
 
   return (

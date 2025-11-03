@@ -4,7 +4,7 @@ import { Navigate } from "react-router-dom";
 import { UserDataContext } from "../context/UserContext";
 
 const UserProtectedWrapper = ({ children }) => {
-  const [user, setUser] = useContext(UserDataContext);
+  const [setUser] = useContext(UserDataContext);
   const [isLoading, setIsLoading] = useState(true);
   const [isAuthorized, setIsAuthorized] = useState(true);
 
